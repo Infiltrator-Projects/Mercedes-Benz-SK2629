@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz SK 2629](previewimage.png)
 
+## History
+
+In 1988 Mercedes-Benz introduced the *Schwere Klasse*, usually shortened to **SK**, as the successor to the heavy models of the Neue Generation. The basic cab shape remained familiar, but a wider grille and a pronounced slope along the lower edge of the side windows gave the new trucks a distinctive appearance.
+
+The 2629 occupied the three-axle, 26-tonne class. Its naturally aspirated OM 442 V8 displaced just over 15 litres and produced 213 kW, or 290 PS. The first two digits of the badge indicated the weight class and the last two the approximate output in tens of horsepower.
+
+Individual jobs dictated what went behind the cab. The 2629 K carried a tipping body, while the 2629 B provided the foundation for a concrete mixer. The tankers, logging combinations and refrigerated bodies in this collection show how differently the available chassis length and axle capacity could be used.
+
 ## Installation
 
 1. [Download 900002629.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-SK2629/raw/refs/heads/main/production/900002629.zip).
