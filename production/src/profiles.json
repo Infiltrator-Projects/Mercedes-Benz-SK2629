@@ -1,0 +1,49 @@
+{
+  "kind": "truck",
+  "map": {
+    "sk_2629_reefer": "sk",
+    "sk_2629_flatbed": "sk",
+    "sk_2629_box_truck": "sk",
+    "sk_2629_snowplough": "sk",
+    "sk_2629_bed_trailer": "sk",
+    "sk_2629_box_trailer": "sk",
+    "sk_2629_fuel_tanker": "sk",
+    "sk_2629_timber_crane": "sk",
+    "sk_2629_water_tanker": "sk",
+    "sk_2629_sewage_tanker": "sk",
+    "sk_2629_water_trailer": "sk",
+    "sk_2629_reefer_trailer": "sk",
+    "sk_2629_timber_trailer": "sk",
+    "sk_2629b_mixer": "sk",
+    "sk_2629k_tipper": "sk"
+  },
+  "profiles": {
+    "sk": {
+      "side": [
+        101,
+        78,
+        42,
+        72,
+        48,
+        43,
+        60,
+        18,
+        85,
+        13,
+        107,
+        14,
+        122,
+        20,
+        127,
+        62,
+        187,
+        68,
+        194,
+        79
+      ],
+      "references": [
+        "https://autoline.info/-/sale/chassis-trucks/Mercedes-Benz/SK-2629--24100810090104643600"
+      ]
+    }
+  }
+}
